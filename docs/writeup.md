@@ -103,6 +103,10 @@ Then add instruction is executed, register Z is set to A+B(5+3) = 8.
 Carry flag is not triggered as there is no integer overflow.  
 Output is sent to out_pins.  
 
+# FPGAO (FPGA online)
+ITS WORKINGGGGGG!!!! Verified each opcode
+![PROUD DADA](image.png)
+
 # Conclusion
 
 Looking back, C404 turns out to be a much more achievable project than I initially expected. What started as an idea I had been day dreaming about for years eventually became a working 4-bit CPU design, implemented in Verilog and taken through the ASIC design flow in less than a week.
